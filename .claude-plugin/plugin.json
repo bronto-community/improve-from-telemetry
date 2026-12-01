@@ -1,0 +1,21 @@
+{
+  "name": "improve-from-telemetry",
+  "displayName": "Improve Claude Code from telemetry",
+  "version": "0.1.0",
+  "description": "A skill that reads your own Claude Code OpenTelemetry data (Bronto MCP preferred; other OTLP backends or local transcripts as fallbacks) and turns it into ranked, verifiable recommendations for your Claude Code setup and habits.",
+  "author": {
+    "name": "Bronto Community"
+  },
+  "keywords": [
+    "claude-code",
+    "telemetry",
+    "opentelemetry",
+    "bronto",
+    "recommendations",
+    "subagents",
+    "hooks"
+  ],
+  "license": "Apache-2.0",
+  "homepage": "https://github.com/bronto-community/improve-from-telemetry",
+  "repository": "https://github.com/bronto-community/improve-from-telemetry"
+}

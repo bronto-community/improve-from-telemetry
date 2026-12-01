@@ -1,0 +1,16 @@
+{
+  "name": "improve-from-telemetry",
+  "description": "Turn your Claude Code telemetry into ranked recommendations for your setup.",
+  "owner": {
+    "name": "Bronto Community"
+  },
+  "plugins": [
+    {
+      "name": "improve-from-telemetry",
+      "source": "./",
+      "description": "Reads your Claude Code OpenTelemetry data (Bronto MCP, other OTLP backends, or local transcripts) and outputs prioritised, verifiable recommendations.",
+      "category": "productivity",
+      "tags": ["telemetry", "opentelemetry", "bronto", "claude-code"]
+    }
+  ]
+}
